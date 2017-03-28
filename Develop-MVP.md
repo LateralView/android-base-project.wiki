@@ -78,3 +78,12 @@ public abstract class BaseActivity<T extends BasePresenter> extends AppCompatAct
    ...
 }
 ```
+
+`BasePresenter` it's been added witch be extended by our Presenters. View interface type should be specified.
+
+```
+public class MainPresenter extends BasePresenter<MainView>
+{
+    ...
+}
+```
