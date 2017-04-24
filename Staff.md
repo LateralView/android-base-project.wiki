@@ -1,4 +1,4 @@
-* [Joaquin Alejo Gatti](https://www.linkedin.com/in/joaquingatti/) Development Manager at Lateral View LLC
+* [Joaquin Alejo Gatti](https://www.linkedin.com/in/joaquingatti/) Operations Leader at Lateral View LLC
 
 * [Martin Bacigalupo](https://www.linkedin.com/in/martinbaciga/) Android Developer at Lateral View LLC
 
