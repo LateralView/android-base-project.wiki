@@ -10,4 +10,4 @@
 
 ***
 
-Want to work with us ? Check our [available jobs](https://lateralview.co/careers)
+Do you want to work with us ? Check our [job openings](https://lateralview.co/careers)
