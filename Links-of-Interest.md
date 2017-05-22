@@ -31,3 +31,7 @@
 * [QR Generator](http://goqr.me/)
 * [Classes Generator from JSON](http://www.jsonschema2pojo.org/)
 * [Parcelable Generator](http://www.parcelabler.com/)
+
+### BLE
+* [BLE Status Codes](http://allmydroids.blogspot.com.ar/2015/06/android-ble-error-status-codes-explained.html)
+
