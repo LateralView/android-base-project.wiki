@@ -37,4 +37,4 @@
 
 ### Animation
 * [Transitions in Android](https://medium.com/@andkulikov/animate-all-the-things-transitions-in-android-914af5477d50)
-* [How Android transitions work] (http://lucasr.org/2014/03/13/how-android-transitions-work/)
+* [How Android transitions work](http://lucasr.org/2014/03/13/how-android-transitions-work/)
