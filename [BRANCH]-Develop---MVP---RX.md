@@ -1,4 +1,4 @@
-This branch was build using MVP (Model View Presenter) to have Views (Activities/Fragmments) dummies as possible.
+This branch was build using MVP (Model View Presenter) to have Views (Activities/Fragmments) dummies as possible and Repository Pattern to abstract the different data sources.
 
 The most importan libraries in this architecture are:
 - Dagger2 for Dependency Injection. The idea is to use Dependency Inversion to abstrac the diferents clases and prevent changes in the usage of them. Also using DI we are force to build a testeable code in case we want to do Unit Testing.
